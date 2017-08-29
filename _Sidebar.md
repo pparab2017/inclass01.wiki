@@ -1,4 +1,4 @@
 * Login
 * Sign up
-* MyInfo
+* [MyInfo](https://github.com/pparab2017/inclass01/wiki/)
 * Update MyInfo
