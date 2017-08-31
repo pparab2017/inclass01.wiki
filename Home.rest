@@ -3,10 +3,9 @@ Welcome to the inclass01 wiki!
 The API and the web app is written in PHP. We have hosted it on the Amazon AWS.
  
 Link: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/ 
-For admin Login
-User name:  admin@test.com
 
-Password : test
+For admin Login: 
+{User name:  admin@test.com, Password : test}
 This Web app allows to monitor the users, add new users, edit existing users and delete users if required.
 
 We have four APIs
