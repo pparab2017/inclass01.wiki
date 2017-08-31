@@ -74,3 +74,10 @@ CREATE TABLE `User` (
   PRIMARY KEY (`id`),
   UNIQUE KEY `email_UNIQUE` (`email`)
 ) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8;
+
+
+
+DATA Storage on the Device and Server:
+1) Device: We store Token in the Shared preferences, apart from that we don't store anything on the device.
+2) Database : As the structure says, we store all the user data on the server. 
+
