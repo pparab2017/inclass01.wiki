@@ -1,16 +1,16 @@
-Welcome to the inclass01 wiki!
+# Welcome to the inclass01 wiki!
 
 The API and the web app is written in PHP. We have hosted it on the Amazon AWS.
  
 Link: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/ 
 
-For admin Login: 
-{User name:  admin@test.com, Password : test}
-This Web app allows to monitor the users, add new users, edit existing users and delete users if required.
+### For admin Login: 
+
+{User name:  admin@test.com, Password : test}. This Web app allows to monitor the users, add new users, edit existing users and delete users if required.
 
 We have four APIs
 
-1) Sign Up:
+## 1) Sign Up:
    (Route: /api/signup, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/signup)
    .This API needs the following form data parameters: {fname,lname,email,password,gender,weight,age,address}. once singed-in, it should give the following response.
 <i>Example:</i>
@@ -29,17 +29,17 @@ We have four APIs
     }
 
 
-2) Login: (Route: /api/login, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/login).This API needs the following form data parameters: {email,password}. Once Logged in it will give a response  similar to the show above.
+## 2) Login: (Route: /api/login, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/login).This API needs the following form data parameters: {email,password}. Once Logged in it will give a response  similar to the show above.
 
-3) Get UserInfo: (Route: /api/myInfo, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/myInfo) To cal this API we will need the JWT token which we passed in the earlier API's i.e. (either the sign up or the login API). This Token needs to be send in the header. 
+## 3) Get UserInfo: (Route: /api/myInfo, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/myInfo) To cal this API we will need the JWT token which we passed in the earlier API's i.e. (either the sign up or the login API). This Token needs to be send in the header. 
 <i>Example:</i> Authorization : Bearer {{Token}} 
 
-4) Update User Info:(Route: /api/update/myInfo,  Complete URL : URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/update/myInfo) to call this API we will have need the JWT token and form data.
+## 4) Update User Info:(Route: /api/update/myInfo,  Complete URL : URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/update/myInfo) to call this API we will have need the JWT token and form data.
 Required argument: {fname,lname,email,gender,weight,age,address}.
 
 
 
-DATA BASE SCHEMA: 
+## DATA BASE SCHEMA: 
 As this is a small app the schema is straight forward and consist of two tables.
 1) Admin to manage the web app, well this has only the admin users.
 
@@ -81,7 +81,7 @@ CREATE TABLE `User` (
 
 
 
-DATA Storage on the Device and Server:
+## DATA Storage on the Device and Server:
 1) Device: We store Token in the Shared preferences, apart from that we don't store anything on the device.
 2) Database : As the structure says, we store all the user data on the server. 
 
