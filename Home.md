@@ -32,3 +32,51 @@ We have four APIs
 
 4) Update User Info:(Route: /api/update/myInfo,  Complete URL : URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/update/myInfo) to call this API we will have need the JWT token and form data.
 Required argument: {fname,lname,email,gender,weight,age,address}.
+
+
+
+DATA BASE SCHEMA: 
+As this is a small app the schema is straight forward and consist of two tables.
+1) Admin to manage the web app, well this has only the admin users.
+
+Schema: 
+<table name="Admin" idMethod="native" phpName="Admin">
+    <column name="id" phpName="Id" type="INTEGER" primaryKey="true" autoIncrement="true" required="true"/>
+    <column name="email" phpName="Email" type="VARCHAR" size="255" required="true"/>
+    <column name="hash" phpName="Hash" type="VARCHAR" size="255" required="true"/>
+    <column name="fname" phpName="Fname" type="VARCHAR" size="255"/>
+    <column name="lname" phpName="Lname" type="VARCHAR" size="255"/>
+    <behavior name="timestampable" />
+    <unique name="email_UNIQUE">
+      <unique-column name="email"/>
+    </unique>
+    <vendor type="mysql">
+      <parameter name="Engine" value="InnoDB"/>
+    </vendor>
+  </table>
+
+
+
+2) User table, which stores all the user information.
+
+Schema: 
+<table name="User" idMethod="native" phpName="User">
+    <column name="id" phpName="Id" type="INTEGER" primaryKey="true" autoIncrement="true" required="true"/>
+    <column name="email" phpName="Email" type="VARCHAR" size="255" required="true"/>
+    <column name="hash" phpName="Hash" type="VARCHAR" size="255" required="true"/>
+    <column name="fname" phpName="Fname" type="VARCHAR" size="255"/>
+    <column name="lname" phpName="Lname" type="VARCHAR" size="255"/>
+    <column name="gender" phpName="Gender" type="CHAR" sqlType="enum('FEMALE','MALE')"/>
+    <column name="age" phpName="Age" type="INTEGER" required="true"/>
+    <column name="weight" phpName="Weight" type="INTEGER" required="true"/>
+    <column name="address" phpName="Address" type="VARCHAR" size="255"/>
+    <column name="created_at" phpName="CreatedAt" type="TIMESTAMP"/>
+    <column name="updated_at" phpName="UpdatedAt" type="TIMESTAMP"/>
+    <behavior name="timestampable" />
+    <unique name="email_UNIQUE">
+      <unique-column name="email"/>
+    </unique>
+    <vendor type="mysql">
+      <parameter name="Engine" value="InnoDB"/>
+    </vendor>
+  </table>
