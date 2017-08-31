@@ -31,4 +31,4 @@ We have four APIs
 <i>Example:</i> Authorization : Bearer {{Token}} 
 
 4) Update User Info:(Route: /api/update/myInfo,  Complete URL : URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/update/myInfo) to call this API we will have need the JWT token and form data.
-{fname,lname,email,gender,weight,age,address}.
+Required argument: {fname,lname,email,gender,weight,age,address}.
