@@ -29,19 +29,22 @@ We have four APIs
     }
 
 
-## 2) Login: (Route: /api/login, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/login).This API needs the following form data parameters: {email,password}. Once Logged in it will give a response  similar to the show above.
+## 2) Login: 
+(Route: /api/login, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/login).This API needs the following form data parameters: {email,password}. Once Logged in it will give a response  similar to the show above.
 
-## 3) Get UserInfo: (Route: /api/myInfo, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/myInfo) To cal this API we will need the JWT token which we passed in the earlier API's i.e. (either the sign up or the login API). This Token needs to be send in the header. 
+## 3) Get UserInfo: 
+(Route: /api/myInfo, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/myInfo) To cal this API we will need the JWT token which we passed in the earlier API's i.e. (either the sign up or the login API). This Token needs to be send in the header. 
 <i>Example:</i> Authorization : Bearer {{Token}} 
 
-## 4) Update User Info:(Route: /api/update/myInfo,  Complete URL : URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/update/myInfo) to call this API we will have need the JWT token and form data.
+## 4) Update User Info:
+(Route: /api/update/myInfo,  Complete URL : URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/update/myInfo) to call this API we will have need the JWT token and form data.
 Required argument: {fname,lname,email,gender,weight,age,address}.
 
 
 
 ## DATA BASE SCHEMA: 
 As this is a small app the schema is straight forward and consist of two tables.
-1) Admin to manage the web app, well this has only the admin users.
+### 1) Admin to manage the web app, well this has only the admin users.
 
 Schema: 
 
@@ -59,7 +62,7 @@ CREATE TABLE `Admin` (
 
 
 
-2) User table, which stores all the user information.
+### 2) User table, which stores all the user information.
 
 Schema: 
 
