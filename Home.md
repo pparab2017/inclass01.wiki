@@ -8,7 +8,8 @@ Link: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/
 
 {User name:  admin@test.com, Password : test}. This Web app allows to monitor the users, add new users, edit existing users and delete users if required.
 
-We have four APIs
+We have four APIs (Find the postman files [here](https://github.com/pparab2017/inclass01/tree/master/app/data/Postman)
+)
 
 ## 1) Sign Up:
    (Route: /api/signup, Complete URL: http://ec2-13-59-39-123.us-east-2.compute.amazonaws.com/api/signup)
@@ -87,4 +88,5 @@ CREATE TABLE `User` (
 ## DATA Storage on the Device and Server:
 1) Device: We store Token in the Shared preferences, apart from that we don't store anything on the device.
 2) Database : As the structure says, we store all the user data on the server. 
+
 
